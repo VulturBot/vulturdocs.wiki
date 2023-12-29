@@ -2,7 +2,6 @@
 
 Контрибьюторы, помогавшие писать статью:
 - NoviWord#1997
-- VenerII#8772
 
 # Навигация
 
@@ -10,26 +9,26 @@
 
 ### [Категория: настройки](https://github.com/VulturBot/vulturdocs/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8)
 
-### [Категория: информация](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### [Категория: информация](https://github.com/VulturBot/vulturdocs/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F)
 
-### [Категория: модерирование](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### [Категория: модерирование](https://github.com/VulturBot/vulturdocs/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:-%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 
-### [Категория: экономика](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: экономика
 
-### [Категория: рейтинг](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: рейтинг
 
-### [Категория: утилиты](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: утилиты
 
-### [Категория: весёлое](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: весёлое
 
-### [Категория: реакции](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: реакции
 
-### [Категория: раздачи](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: раздачи
 
-### [Категория: тикеты](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: тикеты
 
-### [Категория: статистика](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: статистика
 
-### [Категория: приветствие](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: приветствие
 
-### [Категория: экстра](https://github.com/VulturBot/vulturdocs/wiki/%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B8-%D1%81-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8)
+### Категория: экстра
